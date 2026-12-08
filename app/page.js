@@ -14,7 +14,7 @@ export default async function Home() {
   return (
     <main>
       <Confetti recycle={false} />
-      <h1>Coming Soon</h1>
+      <h1>Under Construction</h1>
       <p>
         We are right at this moment rebuilding TabNews, a place on the internet
         for people that work with technology and need to consume content with
