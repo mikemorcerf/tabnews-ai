@@ -1,5 +1,7 @@
 import { spawn } from "node:child_process";
 
+process.loadEnvFile(".env.development");
+
 const url = "http://localhost:3001";
 
 export default async function setup({ provide }) {
