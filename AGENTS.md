@@ -21,6 +21,12 @@ Development of the platform Tab News using agentic development.
 - `npm run format` — format with Prettier (`npm run format:check` only checks)
 - `docker compose up -d` — start the local Postgres 19.0 database (credentials in `.env.development`); `docker compose down` stops it
 
+## Git workflow
+
+- Follow GitHub Flow: never commit directly to `main`; every change goes through a branch and a pull request
+- Always create the branch from an up-to-date `main` (`git switch main && git pull --ff-only`)
+- After the merge, delete both the local and the remote branch
+
 ## Deployment
 
 - GitHub: https://github.com/mikemorcerf/tabnews-ai
